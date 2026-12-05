@@ -1,0 +1,91 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#f3e7cf}
+.wrap{width:1600px;height:1040px;padding:20px;box-sizing:border-box}
+.card{position:relative;width:100%;height:100%;border-radius:10px;overflow:hidden;
+  background:radial-gradient(ellipse at 50% 45%,#f8eedb 0%,#f1e3c6 60%,#e2cba1 100%);
+  box-shadow:0 6px 18px rgba(60,40,20,.35)}
+.card svg.tex{position:absolute;inset:0;width:100%;height:100%}
+/* ---------- picture side ---------- */
+.pic{position:absolute;left:0;top:0;width:760px;height:100%;display:flex;align-items:center;justify-content:center}
+.mount{position:relative;background:#fbf6ea;padding:18px;box-shadow:0 2px 8px rgba(60,40,20,.35), inset 0 0 0 1px #e8dcc2}
+.mount img{display:block;max-height:880px;max-width:660px;width:auto;height:auto;filter:sepia(.14) saturate(.92) contrast(1.03)}
+.corner{position:absolute;width:46px;height:46px;background:#4a3324;opacity:.92}
+.corner.tl{top:-4px;left:-4px;clip-path:polygon(0 0,100% 0,0 100%)}
+.corner.tr{top:-4px;right:-4px;clip-path:polygon(0 0,100% 0,100% 100%)}
+.corner.bl{bottom:-4px;left:-4px;clip-path:polygon(0 0,0 100%,100% 100%)}
+.corner.br{bottom:-4px;right:-4px;clip-path:polygon(100% 0,100% 100%,0 100%)}
+/* ---------- postcard side ---------- */
+.back{position:absolute;left:760px;top:0;right:0;bottom:0;padding:54px 60px 50px 46px;box-sizing:border-box;color:#4a3324}
+.back:before{content:"";position:absolute;left:0;top:70px;bottom:70px;border-left:2px dashed rgba(74,51,36,.45)}
+.hdr{font-family:"Bodoni 72 Smallcaps","Didot",serif;font-size:66px;letter-spacing:14px;text-align:left;color:#4a3324;margin:6px 0 0}
+.sub{font-family:"American Typewriter";font-size:17px;letter-spacing:5px;color:#7a6450;margin-top:2px}
+.rule{height:0;border-top:2px solid #4a3324;border-bottom:1px solid #4a3324;padding-top:3px;margin:16px 0 0;width:470px}
+.stamp{position:absolute;right:58px;top:50px;width:168px;height:206px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.3))}
+.pm{position:absolute;right:170px;top:118px;width:200px;height:200px;opacity:.72}
+.msg{position:absolute;left:46px;top:300px;width:330px;font-family:"Bradley Hand";font-size:31px;line-height:1.55;color:#3b2a1e;transform:rotate(-1.2deg)}
+.msg .sig{display:block;text-align:left;margin-top:18px;font-family:"Trattatello";font-size:34px;color:#8a2f4f}
+.addr{position:absolute;right:60px;top:560px;width:360px;font-family:"American Typewriter";color:#3b2a1e}
+.addr .l{border-bottom:1.5px solid rgba(74,51,36,.6);height:62px;display:flex;align-items:flex-end;padding-bottom:6px;box-sizing:border-box}
+.addr .k{font-size:12px;letter-spacing:3px;color:#7a6450;margin-right:12px;width:70px;flex:none}
+.addr .v{font-size:21px}
+.addr .price{font-family:"Bodoni 72 Smallcaps",serif;font-size:44px;color:#8a2f4f;letter-spacing:1px}
+.foot{position:absolute;left:46px;right:60px;bottom:40px;display:flex;justify-content:space-between;align-items:flex-end;font-family:"American Typewriter";font-size:13px;letter-spacing:3px;color:#7a6450}
+.foot .brand{font-family:"Trattatello";font-size:30px;letter-spacing:0;color:#8a2f4f}
+</style></head><body><div class="wrap"><div class="card">
+<svg class="tex"><defs>
+ <filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .28 0"/></filter>
+ <filter id="st"><feTurbulence type="fractalNoise" baseFrequency=".01" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .18 0 0 0 .22 -.06"/></filter>
+</defs><rect width="100%" height="100%" filter="url(#st)"/><rect width="100%" height="100%" filter="url(#g)"/></svg>
+
+<div class="pic"><div class="mount"><img id="art">
+ <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></div></div>
+
+<div class="back">
+ <div class="hdr">POST CARD</div>
+ <div class="sub">CORRESPONDENCE &nbsp;·&nbsp; ADDRESS</div>
+ <div class="rule"></div>
+
+ <svg class="stamp" viewBox="0 0 168 206"><defs><mask id="perf"><rect width="168" height="206" fill="#fff"/><g id="holes" fill="#000"></g></mask></defs>
+  <rect width="168" height="206" fill="#fbf6ea" mask="url(#perf)"/>
+  <rect x="13" y="13" width="142" height="180" fill="#8a2f4f"/>
+  <rect x="18" y="18" width="132" height="170" fill="none" stroke="#f6ead2" stroke-width="1"/>
+  <text x="84" y="40" text-anchor="middle" font-family="American Typewriter" font-weight="bold" font-size="14" letter-spacing="4" fill="#f6ead2">INDIA</text>
+  <image href="file:///Users/subhaparashar/sillcottvista/images/favicon.png" x="29" y="50" width="110" height="110"/>
+  <text x="84" y="182" text-anchor="middle" font-family="American Typewriter" font-weight="bold" font-size="26" fill="#f6ead2" id="sp">₹250</text>
+ </svg>
+ <script>(function(){var g=document.getElementById('holes'),ns='http://www.w3.org/2000/svg';function c(x,y){var e=document.createElementNS(ns,'circle');e.setAttribute('cx',x);e.setAttribute('cy',y);e.setAttribute('r',5.5);g.appendChild(e);}
+ for(var x=7;x<=168;x+=14){c(x,0);c(x,206);} for(var y=7;y<=206;y+=14.3){c(0,y);c(168,y);} })();</script>
+ <svg class="pm" viewBox="0 0 200 200">
+  <defs><path id="arc" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#4a3324" stroke-width="3"/>
+  <circle cx="100" cy="100" r="56" fill="none" stroke="#4a3324" stroke-width="2"/>
+  <text font-family="American Typewriter" font-size="17" letter-spacing="3" fill="#4a3324"><textPath href="#arc" startOffset="2%">SILLCOTT VISTA ✦ HANDMADE ✦</textPath></text>
+  <text x="100" y="94" text-anchor="middle" font-family="American Typewriter" font-size="17" fill="#4a3324" id="pd">01 DEC</text>
+  <text x="100" y="118" text-anchor="middle" font-family="American Typewriter" font-size="17" fill="#4a3324" id="py">2026</text>
+  <g fill="none" stroke="#4a3324" stroke-width="3"><path d="M-120,70 q20,-12 40,0 t40,0 t40,0 t40,0"/><path d="M-120,100 q20,-12 40,0 t40,0 t40,0 t40,0"/><path d="M-120,130 q20,-12 40,0 t40,0 t40,0 t40,0"/></g>
+ </svg>
+
+ <div class="msg"><span id="cap"></span><span class="sig">— Subha</span></div>
+
+ <div class="addr">
+  <div class="l"><span class="k">TITLE</span><span class="v" id="ti"></span></div>
+  <div class="l"><span class="k">MEDIUM</span><span class="v" id="me"></span></div>
+  <div class="l"><span class="k">EDITION</span><span class="v">Original · Signed</span></div>
+  <div class="l"><span class="k">PRICE</span><span class="price" id="pr"></span></div>
+ </div>
+
+ <div class="foot"><span class="brand">Sillcott Vista</span><span><span id="no"></span> &nbsp;·&nbsp; SILLCOTTVISTA.COM</span></div>
+</div>
+</div></div><script>
+var d=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+var $=function(i){return document.getElementById(i)};
+$('art').src=d.art; $('ti').textContent=d.title; $('me').textContent=d.medium;
+$('pr').textContent='₹'+d.price; $('sp').textContent='₹'+d.price; $('pd').textContent=d.day; $('py').textContent=d.year;
+$('no').textContent='No. '+String(d.n).padStart(3,'0');
+var c=d.caption; c=c.replace(/([A-Za-z])”$/,'$1.”'); $('cap').textContent=c;
+function fit(){ var m=document.querySelector('.msg'), fs=31; m.style.fontSize=fs+'px';
+  while(m.offsetHeight>330 && fs>20){fs-=1;m.style.fontSize=fs+'px';}
+  var t=$('ti'), ts=21; t.style.fontSize=ts+'px';
+  while(t.offsetHeight>54 && ts>15){ts-=1;t.style.fontSize=ts+'px';} }
+document.fonts.ready.then(fit); $('art').onload=fit; fit();
+</script></body></html>
