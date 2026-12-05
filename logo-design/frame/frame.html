@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0}
+.f{width:800px;height:1000px;position:relative;box-sizing:border-box;
+  background:linear-gradient(135deg,#5a3e2b,#3b2a1e 40%,#5a3e2b 60%,#2e2017);padding:26px}
+.gold{position:absolute;inset:20px;border:3px solid #b8925a;box-shadow:inset 0 0 0 1px #6b4c2e, 0 0 0 1px #2e2017}
+.mat{position:relative;width:100%;height:100%;box-sizing:border-box;background:#f3e7cf;
+  box-shadow:inset 0 0 18px rgba(74,51,36,.55), inset 0 0 2px rgba(0,0,0,.6)}
+.mat svg.grain{position:absolute;inset:0;width:100%;height:100%}
+.photo{position:absolute;left:74px;top:74px;width:600px;height:800px;overflow:hidden;
+  box-shadow:0 0 0 1px #4a3324, 0 2px 6px rgba(0,0,0,.35)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.12) contrast(1.02)}
+svg.deco{position:absolute;inset:0;width:100%;height:100%}
+</style></head><body>
+<div class="f"><div class="gold"></div><div class="mat">
+ <svg class="grain"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .25 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+ <svg class="deco" viewBox="0 0 748 948">
+  <g fill="none" stroke="#4a3324">
+   <rect x="58" y="58" width="632" height="832" stroke-width="1.2"/>
+   <rect x="50" y="50" width="648" height="848" stroke-width="2.2"/>
+  </g>
+  <g fill="none" stroke="#8a2f4f" stroke-width="1.6">
+   <path id="c" d="M16,52 C16,30 30,16 52,16 M24,40 C28,30 32,26 42,24 M16,52 C22,48 26,44 24,40 M52,16 C48,22 44,26 42,24"/>
+   <use href="#c" transform="translate(748,0) scale(-1,1)"/>
+   <use href="#c" transform="translate(0,948) scale(1,-1)"/>
+   <use href="#c" transform="translate(748,948) scale(-1,-1)"/>
+  </g>
+  <g fill="#8a2f4f"><path d="M374,20 l7,9 -7,9 -7,-9z"/><path d="M374,910 l7,9 -7,9 -7,-9z"/>
+   <path d="M20,474 l9,-7 9,7 -9,7z"/><path d="M710,474 l9,-7 9,7 -9,7z"/></g>
+  <g stroke="#4a3324" stroke-width="1"><line x1="300" y1="29" x2="360" y2="29"/><line x1="388" y1="29" x2="448" y2="29"/>
+   <line x1="300" y1="919" x2="360" y2="919"/><line x1="388" y1="919" x2="448" y2="919"/></g>
+ </svg>
+ <div class="photo"><img id="art" src=""></div>
+</div></div>
+<script>document.getElementById('art').src=decodeURIComponent(location.hash.slice(1));</script>
+</body></html>
